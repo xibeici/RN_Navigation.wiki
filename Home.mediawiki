@@ -1,0 +1,3 @@
+Welcome to the xibeici wiki!
+
+将分享一些自己自定义的RN组件用法
